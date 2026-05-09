@@ -1,0 +1,40 @@
+{
+  "name": "TextCultivationRPG",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+
+      "Shared": {
+        "$path": "src/ReplicatedStorage/Shared"
+      },
+
+      "Remotes": {
+        "$className": "Folder",
+
+        "ActionRequest": {
+          "$className": "RemoteEvent"
+        },
+
+        "StateUpdate": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/ServerScriptService"
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      }
+    }
+  }
+}
